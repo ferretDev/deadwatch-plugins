@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-16T20:10:43Z",
+  "updated_at": "2026-11-29T00:57:44Z",
   "plugins": {
     "dw-dossier": {
       "version": "2.5.1",
@@ -12,14 +12,14 @@
       "released_at": "2026-11-15T23:15:59Z"
     },
     "warden-scanner": {
-      "version": "1.15.0",
-      "package": "https://github.com/ferretDev/deadwatch-plugins/releases/download/warden-scanner-1.15.0/warden-scanner-1.15.0.zip",
-      "sha256": "398faceadb58d89e2bfab1f01887417c062a151330187858d4d1063a8c66484e",
+      "version": "1.17.2",
+      "package": "https://github.com/ferretDev/deadwatch-plugins/releases/download/warden-scanner-1.17.2/warden-scanner-1.17.2.zip",
+      "sha256": "242f35b8a4b117d4a280eebb2a798910e90165a2742a1242a6a04a257c47a21a",
       "name": "Warden Scanner",
       "requires_php": "8.0",
       "tested": "7.1",
-      "changelog": "1.15.0 \u2014 PHP errors on demand. Your DeadWatch can read this site's PHP error log and debug.log, masked, as a read that changes nothing. A timed capture logs every error level to a private file for up to 60 minutes and stops on its own; wp-config.php is never edited. When the site hits a fatal error, one masked report goes to the paired DeadWatch account: the error, where it was raised, which plugin or theme, and the last log lines; one report per distinct error, and a site administrator switches it on or off (off always holds). Errors while WordPress is still loading are reported through a small handler file in wp-content that Warden removes when reports are off. Fixed: an uncaught error in any plugin or theme gave visitors an empty page instead of the WordPress error page, and warnings from other plugins were kept out of the PHP error log. Fixed: several lines written to the PHP error log on every request, and a translation notice under WordPress 6.7 and later. Security: remote updates, rollbacks, plugin installs and plugin switches from DeadWatch now follow this site's fleet access setting and are written to the activity log. Updates and rollbacks need reads and changes; installing, switching or deleting a plugin needs incident response; with fleet access off, none of them run. Quarantined files are stored under a name no web server runs, and copies made by earlier versions are renamed once. A restore checks the stored path again before it writes. The .htaccess backup takes only .htaccess files inside this install. Log lines kept with incident evidence are masked. The settings tool takes its exact action words only.",
-      "released_at": "2026-11-16T20:10:43Z"
+      "changelog": "1.17.2 — Update now: scheduled scans, \"Scan now\" and the setup benchmark had been finishing without reading a single file, so a site read as clean whatever was on it (since 1.6.0). An empty folder list now means the whole install. Also: a scan can no longer be walked around by folder name, file extension, file size, an unreadable folder or a planted stop file; one odd file name no longer empties the findings; a scan no longer re-walks the install for ever when the file count is a multiple of fifty; the database scan keeps its findings when memory is short and no longer reports Warden's own record of the last scan; Warden's own and empty index.php files in uploads are not reported as scripts. Licence: a paired site with an old API key left behind and no API address read as unlicensed whatever the paired account granted; it now asks through its pairing. New: \"Trust this plugin as it is now\" on each plugin's group of findings, also from the paired DeadWatch account: its files are left out of scans until one changes or a new file appears. Core reset copies first and removes only what WordPress does not ship. On a network, pairing and file changes need a network administrator; a site that forbids file changes (DISALLOW_FILE_MODS) is not changed by remote update, install, delete or rollback. Includes everything from 1.16.0 to 1.17.1 (stored scan data under names that cannot be guessed, signed snapshot, masked passwords and keys in what is shown or sent).",
+      "released_at": "2026-11-29T00:57:44Z"
     },
     "deadwatch-inspector": {
       "version": "1.0.0",
@@ -27,7 +27,7 @@
       "sha256": "896de82d8b5463de0e6eff9fb0da379c0842a0c884712780b43dfdd003dcea9a",
       "name": "Inspector",
       "store_url": null,
-      "changelog": "1.0.0 \u2014 First production build: connect to your own DeadWatch, on-demand page tools, store-ready manifest.",
+      "changelog": "1.0.0 — First production build: connect to your own DeadWatch, on-demand page tools, store-ready manifest.",
       "released_at": "2026-09-18T22:24:45Z"
     }
   }
