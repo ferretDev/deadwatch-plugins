@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T00:57:44Z",
+  "updated_at": "2026-12-06T02:49:00Z",
   "plugins": {
     "dw-dossier": {
       "version": "2.5.1",
@@ -12,14 +12,14 @@
       "released_at": "2026-11-15T23:15:59Z"
     },
     "warden-scanner": {
-      "version": "1.17.2",
-      "package": "https://github.com/ferretDev/deadwatch-plugins/releases/download/warden-scanner-1.17.2/warden-scanner-1.17.2.zip",
-      "sha256": "242f35b8a4b117d4a280eebb2a798910e90165a2742a1242a6a04a257c47a21a",
+      "version": "1.17.3",
+      "package": "https://github.com/ferretDev/deadwatch-plugins/releases/download/warden-scanner-1.17.3/warden-scanner-1.17.3.zip",
+      "sha256": "7cbbe80ecf015b0a65e935c84294d863d14537a7e2081781be76046b70149500",
       "name": "Warden Scanner",
       "requires_php": "8.0",
       "tested": "7.1",
-      "changelog": "1.17.2 — Update now: scheduled scans, \"Scan now\" and the setup benchmark had been finishing without reading a single file, so a site read as clean whatever was on it (since 1.6.0). An empty folder list now means the whole install. Also: a scan can no longer be walked around by folder name, file extension, file size, an unreadable folder or a planted stop file; one odd file name no longer empties the findings; a scan no longer re-walks the install for ever when the file count is a multiple of fifty; the database scan keeps its findings when memory is short and no longer reports Warden's own record of the last scan; Warden's own and empty index.php files in uploads are not reported as scripts. Licence: a paired site with an old API key left behind and no API address read as unlicensed whatever the paired account granted; it now asks through its pairing. New: \"Trust this plugin as it is now\" on each plugin's group of findings, also from the paired DeadWatch account: its files are left out of scans until one changes or a new file appears. Core reset copies first and removes only what WordPress does not ship. On a network, pairing and file changes need a network administrator; a site that forbids file changes (DISALLOW_FILE_MODS) is not changed by remote update, install, delete or rollback. Includes everything from 1.16.0 to 1.17.1 (stored scan data under names that cannot be guessed, signed snapshot, masked passwords and keys in what is shown or sent).",
-      "released_at": "2026-11-29T00:57:44Z"
+      "changelog": "1.17.3 — Update now if a site runs WP-CLI or server cron: 1.17.2 lowered PHP's memory limit to 128M on every request, so a site that needs more stopped in WP-CLI and its scheduled tasks stopped; the limit is now only ever raised. Fewer false alarms: a wordpress.org plugin updated outside WordPress is checked against wordpress.org's own files instead of being reported as changed, and a plugin with no wordpress.org file list can be checked against the vendor's list held by the paired DeadWatch account. New read: hold one plugin against its published file list and see exactly which files differ. \"Trust this plugin as it is now\" is tightened: a trusted list edited on disk afterwards is no longer used. A paired site re-announces its tools to DeadWatch after an update (connect 0.5.9), and a site with an object cache no longer reads as unpaired after pairing.",
+      "released_at": "2026-12-06T02:49:00Z"
     },
     "deadwatch-inspector": {
       "version": "1.0.0",
