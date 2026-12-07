@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T02:49:00Z",
+  "updated_at": "2026-12-07T01:17:26Z",
   "plugins": {
     "dw-dossier": {
       "version": "2.5.1",
@@ -12,14 +12,14 @@
       "released_at": "2026-11-15T23:15:59Z"
     },
     "warden-scanner": {
-      "version": "1.17.3",
-      "package": "https://github.com/ferretDev/deadwatch-plugins/releases/download/warden-scanner-1.17.3/warden-scanner-1.17.3.zip",
-      "sha256": "7cbbe80ecf015b0a65e935c84294d863d14537a7e2081781be76046b70149500",
+      "version": "1.17.4",
+      "package": "https://github.com/ferretDev/deadwatch-plugins/releases/download/warden-scanner-1.17.4/warden-scanner-1.17.4.zip",
+      "sha256": "21621a86d7d4c79bd798bc7cba7808d8b97534b3f1c33aeba72863887792183a",
       "name": "Warden Scanner",
       "requires_php": "8.0",
       "tested": "7.1",
-      "changelog": "1.17.3 — Update now if a site runs WP-CLI or server cron: 1.17.2 lowered PHP's memory limit to 128M on every request, so a site that needs more stopped in WP-CLI and its scheduled tasks stopped; the limit is now only ever raised. Fewer false alarms: a wordpress.org plugin updated outside WordPress is checked against wordpress.org's own files instead of being reported as changed, and a plugin with no wordpress.org file list can be checked against the vendor's list held by the paired DeadWatch account. New read: hold one plugin against its published file list and see exactly which files differ. \"Trust this plugin as it is now\" is tightened: a trusted list edited on disk afterwards is no longer used. A paired site re-announces its tools to DeadWatch after an update (connect 0.5.9), and a site with an object cache no longer reads as unpaired after pairing.",
-      "released_at": "2026-12-06T02:49:00Z"
+      "changelog": "1.17.4 — Fewer false alarms, from the first scans across a fleet (one site went from 32 flagged files to 1). Uploads: a guard index.php that runs nothing (tags and comments only) and WPForms' 404 guard are no longer reported as scripts, and PHP files that only hold data (dompdf font measurements used by PDF invoice plugins) are not reported either; one added line of code makes either a script again. Page check: Google Tag Manager's hidden iframe is accepted when the page also loads the same container's gtm.js; any other hidden iframe is still reported. Database: Warden's own page-check record is not scanned, and spam kept in stored contact-form messages (Flamingo, WPForms, Gravity Forms, Fluent Forms, Elementor, Forminator) is a note, not a threat.",
+      "released_at": "2026-12-07T01:17:26Z"
     },
     "deadwatch-inspector": {
       "version": "1.0.0",
